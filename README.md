@@ -4,9 +4,9 @@ By **Muhammed Mubashir** · GitHub: [mhdmubashir](https://github.com/mhdmubashir
 
 ## Install
 
-1. Download [`job-apply-autopilot.skill`](https://github.com/mhdmubashir/job-apply-autopilot/releases/latest/download/job-apply-autopilot.skill) from [Releases](https://github.com/mhdmubashir/job-apply-autopilot/releases/latest). It's a zip of `SKILL.md` + `references/`.
+1. Download the ZIP: [job-apply-autopilot-main.zip](https://github.com/mhdmubashir/job-apply-autopilot/archive/refs/heads/main.zip) (or green **Code** button → **Download ZIP**). Don't unzip it.
 2. In Claude, open Settings → Capabilities → Skills.
-3. Click "Upload skill" and choose the file.
+3. Click "Upload skill" and choose the ZIP file.
 4. Turn the skill on.
 5. Optional: connect LinkedIn, Naukri or Gmail in Settings → Connectors, or install Claude in Chrome.
 
