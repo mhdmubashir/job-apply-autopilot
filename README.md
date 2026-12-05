@@ -4,9 +4,11 @@ By **Muhammed Mubashir** · GitHub: [mhdmubashir](https://github.com/mhdmubashir
 
 ## Install
 
+> Do this on a **computer** (claude.ai in a browser, or the Claude desktop app). The mobile app can't add skills.
+
 1. Download the ZIP: [job-apply-autopilot-main.zip](https://github.com/mhdmubashir/job-apply-autopilot/archive/refs/heads/main.zip) (or green **Code** button → **Download ZIP**). Don't unzip it.
-2. In Claude, open Settings → Capabilities → Skills.
-3. Click "Upload skill" and choose the ZIP file.
+2. In Claude, open **Settings → Plugins → Skills**.
+3. Upload the ZIP file.
 4. Turn the skill on.
 5. Optional: connect LinkedIn, Naukri or Gmail in Settings → Connectors, or install Claude in Chrome.
 
